@@ -8,8 +8,6 @@ project/dist/
 .vite/
 
 # Environment files
-.env
-.env.local
 .env.*.local
 
 # Logs
@@ -28,8 +26,8 @@ yarn.lock
 pnpm-lock.yaml
 
 # IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
 
+config.bat
