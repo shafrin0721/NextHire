@@ -5,8 +5,8 @@
   "source": "./index.html",
   "description": "NextHire - Modern HR Recruitment Platform with AI Screening, Skill Tests & Analytics",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build"
+    "dev": "node init && vite",
+    "build": "node init && vite build"
   },
   "dependencies": {
     "@radix-ui/react-avatar": "^1.1.11",
